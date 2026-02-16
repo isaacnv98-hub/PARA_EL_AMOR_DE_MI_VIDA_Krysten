@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <title>Para el Amor de Todas Mis Vidas, Krysten ❤️</title>
+    <link rel="icon" type="image/x-icon" href="Love_files/icon.png">
+    <meta name="language" content="es-ES">
+    <meta name="title" content="title">
+    <link type="text/css" rel="stylesheet" href="./Love_files/default.css">
+    <script type="text/javascript" src="./Love_files/jquery.min.js"></script>
+    <script type="text/javascript" src="./Love_files/jscex.min.js"></script>
+    <script type="text/javascript" src="./Love_files/jscex-parser.js"></script>
+    <script type="text/javascript" src="./Love_files/jscex-jit.js"></script>
+    <script type="text/javascript" src="./Love_files/jscex-builderbase.min.js"></script>
+    <script type="text/javascript" src="./Love_files/jscex-async.min.js"></script>
+    <script type="text/javascript" src="./Love_files/jscex-async-powerpack.min.js"></script>
+    <script type="text/javascript" src="./Love_files/functions.js" charset="utf-8"></script>
+    <script type="text/javascript" src="./Love_files/love.js" charset="utf-8"></script>
+</head>
+
+ <!-- 
+
+Contáctame:
+
+    * Invitame un café
+ https://buymeacoffee.com/alexx.dev
+
+    * Portafolio Web
+ https://alexxdev.vercel.app
+
+    * Sigueme en tiktok
+ https://www.tiktok.com/@alexx.dev?is_from_webapp=1&sender_device=pc 
+ 
+    *Canal de WhatsApp
+ https://whatsapp.com/channel/0029VazQEXq90x2vIdNkrH1p
+
+ 
+ WhatsApp: +52 1 55 6628 1018
+
+-->
+
+<body>
+    <!-- Reproductor de música -->
+    <audio id="bgMusic" autoplay loop>
+        <source src="Love_files/musica.mp3" type="audio/mpeg">
+    </audio>
+    
+    <!-- Control de música flotante -->
+    <div id="music-control" onclick="toggleMusic()">
+        <span id="music-icon">🎵</span>
+    </div>
+
+    <div id="main">
+        <div id="error" style="display: none !important;">
+            Tu navegador que estás usando no es compatible con el contenido que se va a mostrar. 
+            Por favor, usa Google (<a href="http://www.google.cn/chrome/intl/zh-CN/landing_chrome.html?hl=zh-CN&brand=CHMI">Chrome</a>) 
+            o Firefox (<a href="http://firefox.com.cn/download/">Firefox</a>)~
+        </div>
+
+        <div id="wrap">
+            <div id="text">
+                <div id="code">
+                    <span class="say">Para el Amor de Todas Mis Vidas, Krysten ❤️</span><br>
+                    <span class="say">Es el segundo San Valentín contigo desde que nos reencontramos, pero el tercero desde que me enamoré de ti.</span><br>
+                    <span class="say">Aún recuerdo ese día hace 4 años cuando llegaste de la nada con un chocolate. Éramos unos niños con un amor inocente que hoy, junto con nosotros, crece y madura.</span><br>
+                    <span class="say">Hasta que un día pasemos un San Valentín en el que amanezca a tu lado, le encarguemos los hijos a tu mamá para salir juntos, llegar a dormir y amanecer contigo al día siguiente otra vez.</span><br>
+                    <span class="say"><span class="space"></span> — Te amo y cada día contigo es una vida entera.</span>
+                </div>
+            </div>
+            <div id="clock-box">
+                <a>Mi amor</a>
+                <a>por ti</a> comenzó hace...
+                <div id="clock"></div>
+            </div>
+
+            <canvas id="canvas" width="1100" height="680"></canvas>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    
+    <script>
+        // Control de música
+        function toggleMusic() {
+            var music = document.getElementById('bgMusic');
+            var icon = document.getElementById('music-icon');
+            if (music.paused) {
+                music.play();
+                icon.textContent = '🎵';
+            } else {
+                music.pause();
+                icon.textContent = '🔇';
+            }
+        }
+        
+        // Intentar reproducir la música automáticamente
+        window.addEventListener('load', function() {
+            var music = document.getElementById('bgMusic');
+            music.volume = 0.3;
+            music.play().catch(function(error) {
+                console.log('Autoplay bloqueado. Click para reproducir.');
+            });
+        });
+    </script>
+
+</body>
+
+ <!-- 
+
+Contáctame:
+
+    * Invitame un café
+ https://buymeacoffee.com/alexx.dev
+
+    * Portafolio Web
+ https://alexxdev.vercel.app
+
+    * Sigueme en tiktok
+ https://www.tiktok.com/@alexx.dev?is_from_webapp=1&sender_device=pc 
+ 
+    *Canal de WhatsApp
+ https://whatsapp.com/channel/0029VazQEXq90x2vIdNkrH1p
+
+ 
+ WhatsApp: +52 1 55 6628 1018
+
+-->
+</html>
